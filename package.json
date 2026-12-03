@@ -1,0 +1,28 @@
+{
+  "name": "@mansoorali6266/mini-redis",
+  "version": "0.1.0",
+  "description": "Mini Redis built from scratch with DSA: hash map, min-heap, LRU, AVL tree, trie",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client/client.js"
+  },
+  "bin": { "mini-redis": "./src/cli.js" },
+  "files": ["src", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MansoorAli6266/mini-redis.git"
+  },
+  "bugs": { "url": "https://github.com/MansoorAli6266/mini-redis/issues" },
+  "homepage": "https://github.com/MansoorAli6266/mini-redis#readme",
+  "keywords": ["redis", "cache", "dsa", "in-memory", "lru", "heap", "avl", "trie"],
+  "author": "Mansoor Ali",
+  "license": "MIT",
+  "publishConfig": { "access": "public" }
+}
