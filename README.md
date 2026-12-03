@@ -1,4 +1,4 @@
-# @mansoorali6266/mini-redis
+# @mansoorali/mini-redis
 
 A small Redis-like in-memory store built from scratch with classic data structures:
 hash map, min-heap, LRU (hash map + doubly linked list), AVL tree and trie.
@@ -6,14 +6,14 @@ Zero dependencies. Node.js 18+.
 
 ## Install
 
-    npm install @mansoorali6266/mini-redis
+    npm install @mansoorali/mini-redis
 
 ## Three ways to use it
 
 ### 1. Embedded (Express, Fastify, NestJS, scripts)
 
 ```js
-import { MiniRedis, cached } from '@mansoorali6266/mini-redis';
+import { MiniRedis, cached } from '@mansoorali/mini-redis';
 
 const db = new MiniRedis({ maxKeys: 1000, persistPath: './data.aof' });
 
@@ -29,10 +29,10 @@ You can also run any command as an array: `db.execute(['SET', 'name', 'Ali'])`.
 
 ### 2. Standalone server (TCP)
 
-    npx @mansoorali6266/mini-redis --port 6380 --http 8080 --aof data.aof --max-keys 1000
+    npx @mansoorali/mini-redis --port 6380 --http 8080 --aof data.aof --max-keys 1000
 
 ```js
-import { MiniRedisClient } from '@mansoorali6266/mini-redis/client';
+import { MiniRedisClient } from '@mansoorali/mini-redis/client';
 
 const c = new MiniRedisClient({ port: 6380 });
 await c.set('otp', '4821', 60);
@@ -111,7 +111,7 @@ absolute times (`PEXPIREAT`), so TTLs survive restarts correctly.
 ## Limits
 
 - Node.js only. Browsers must use the HTTP server.
-- ESM package (`import`). From CommonJS use `const { MiniRedis } = await import('@mansoorali6266/mini-redis')`.
+- ESM package (`import`). From CommonJS use `const { MiniRedis } = await import('@mansoorali/mini-redis')`.
 - No authentication, replication, transactions or pub/sub. **Do not expose the ports to the public internet.**
 - The AOF uses synchronous appends and is never compacted, so it grows over time.
 

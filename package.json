@@ -1,5 +1,5 @@
 {
-  "name": "@mansoorali6266/mini-redis",
+  "name": "@mansoorali/mini-redis",
   "version": "0.1.0",
   "description": "Mini Redis built from scratch with DSA: hash map, min-heap, LRU, AVL tree, trie",
   "type": "module",
@@ -8,7 +8,7 @@
     ".": "./src/index.js",
     "./client": "./src/client/client.js"
   },
-  "bin": { "mini-redis": "./src/cli.js" },
+  "bin": { "mini-redis": "src/cli.js" },
   "files": ["src", "README.md", "LICENSE"],
   "engines": { "node": ">=18" },
   "scripts": {

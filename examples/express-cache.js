@@ -1,7 +1,7 @@
 // Example: Mini Redis as a cache + rate limiter in an Express app.
-// Run inside a project that has express installed:  npm i express @mansoorali6266/mini-redis
+// Run inside a project that has express installed:  npm i express @mansoorali/mini-redis
 import express from 'express';
-import { MiniRedis, cached } from '@mansoorali6266/mini-redis';
+import { MiniRedis, cached } from '@mansoorali/mini-redis';
 
 const app = express();
 const db = new MiniRedis({ maxKeys: 1000, persistPath: './cache.aof' });
